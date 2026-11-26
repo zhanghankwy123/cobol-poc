@@ -1,13 +1,13 @@
-## Agent skills
+## Agent skills（技能配置）
 
-### Issue tracker
+### Issue 追踪器
 
-Issues and specs live in GitHub Issues for `zhanghankwy123/cobol-poc`, using the `gh` CLI. See `docs/agents/issue-tracker.md`.
+本仓库的 issue 和规格说明存放在 GitHub Issues 中，使用 `gh` CLI 操作。详见 `docs/agents/issue-tracker.md`。
 
-### Triage labels
+### Triage 标签
 
-Triage uses the five canonical role labels (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+Triage 使用五个标准角色标签（`needs-triage`、`needs-info`、`ready-for-agent`、`ready-for-human`、`wontfix`）。详见 `docs/agents/triage-labels.md`。
 
-### Domain docs
+### 领域文档
 
-Domain docs use a single-context layout (`GLOSSARY.md` and `docs/adr/` at the repo root). See `docs/agents/domain.md`.
+领域文档采用单上下文布局（仓库根目录的 `GLOSSARY.md` 和 `docs/adr/`）。详见 `docs/agents/domain.md`。
